@@ -1,2 +1,3 @@
 # repo_demo
-this is my first Git Repository in learning
+this is my first Git Repository in learning.
+Author - Madhav
